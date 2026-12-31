@@ -1,6 +1,28 @@
 <!-- HEADER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,30:0d0000,65:6b0000,100:900000&height=240&section=header&text=AKSHAT%20KUMAR&fontSize=70&fontColor=e8e8e8&animation=twinkling&fontAlignY=42&desc=Founder%20%40%20Ever%20Shtar%20%7C%20Developer%20%7C%20Builder&descSize=16&descAlignY=64&descColor=b08080" width="100%" />
 
+<!-- TOP FOLD: HIREABLE ENGINEERING SUMMARY -->
+<div align="center">
+
+### Akshat Kumar — Backend, Automation & Full-Stack Engineer
+
+**Python · FastAPI · TypeScript · React · React Native · Scraping & API Pipelines**
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-akshat.shtar.space%2Fakshat--pro-DC2626?style=flat-square)](https://akshat.shtar.space/akshat-pro/)
+[![Upwork](https://img.shields.io/badge/Upwork-Hire%20Me-14A800?style=flat-square&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01035cad020acc3183)
+[![Open Collective](https://img.shields.io/badge/Open%20Collective-akshat--kumar-1F87FF?style=flat-square&logo=opencollective&logoColor=white)](https://opencollective.com/akshat-kumar)
+[![Email](https://img.shields.io/badge/Email-akshatunseen%40gmail.com-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:akshatunseen@gmail.com)
+
+</div>
+
+**Open-source & production engineering:**
+- **tscircuit/core:** Active TypeScript bug-fix contributor — [PR #6467](https://github.com/tscircuit/core/pull/6467) (approved, SI unit validation), [PR #6466](https://github.com/tscircuit/core/pull/6466) (bottom-layer flip), [PR #6465](https://github.com/tscircuit/core/pull/6465) (IEEE-754 precision fix)
+- **HiveForensics-AI/knolo-core:** [PR #5135](https://github.com/HiveForensics-AI/knolo-core/pull/5135) (strict envelope validation, fail-closed checks)
+- **Expensify/App:** Active contributor focused on reproducible root-cause fixes & Jest/Reassure tests (`Upwork ID: ~01035cad020acc3183`)
+- **Systems shipped:** Privacy-first AI expense analyzer ([Lens Shtar](https://github.com/Akshat-xe/Lens-Shtar)), Android app (`SHTAR MC`), FastAPI enrichment & automation pipelines
+
+---
+
 <div align="center">
 
 <br/>
@@ -40,7 +62,7 @@
 | 04 | **Love Over Coffee** — Premium vegetarian cafe website, Indore | [github.com/Akshat-xe/Love-Over-Coffee](https://github.com/Akshat-xe/Love-Over-Coffee) | [loveovercoffee.shtar.space](https://loveovercoffee.shtar.space) |
 | 05 | **Orah Cafe** — Modern cafe experience website, Perth AU | [github.com/Akshat-xe/Orah-Cafe](https://github.com/Akshat-xe/Orah-Cafe) | [orahcafe.shtar.space](https://orahcafe.shtar.space) |
 | 06 | **Arvind Canteen** — Traditional eatery est. 1956, Barharwa Jharkhand | [github.com/Akshat-xe/Arvind-Canteen-Barharwa](https://github.com/Akshat-xe/Arvind-Canteen-Barharwa) | [arvindcafe.shtar.space](https://arvindcafe.shtar.space) |
-| 07 | **Portfolio** — Personal portfolio & showcase codebase | [github.com/Akshat-xe/Portfolio](https://github.com/Akshat-xe/Portfolio) | [akshat.shtar.space](https://akshat.shtar.space) |
+| 07 | **Portfolio** — Personal portfolio & showcase codebase | [github.com/Akshat-xe/Portfolio](https://github.com/Akshat-xe/Portfolio) | [akshat.shtar.space/akshat-pro](https://akshat.shtar.space/akshat-pro/) |
 | 08 | **Nihshreyasa Vidyapeeth** — Educational & cultural portal | [github.com/Akshat-xe/Nihshreyasa-Vidyapeeth](https://github.com/Akshat-xe/Nihshreyasa-Vidyapeeth) | [nv.shtar.space](https://nv.shtar.space) |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:180000,100:460000&height=2" width="100%" />
